@@ -1,5 +1,6 @@
 ## Important note
 ALWAYS Save your work!
+
 ![image](https://github.com/Harazin-ARI/loomis/assets/170932966/d8eb55ec-bb6c-4b64-b535-6f79758bdcf0)
 
 To add a component in the Sitecore Experience Editor please follow these steps:
