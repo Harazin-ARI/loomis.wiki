@@ -22,10 +22,10 @@ To add a component in the Sitecore Experience Editor please follow these steps:
 ![image](https://github.com/Harazin-ARI/loomis/assets/170932966/b47ef67f-c779-4f28-95ac-ceb0587fa152)
 
 * Upon choosing a component and pressing "Select", a new window with the following options will appear (the top two bolded options are the most commonly used):
-> * Select Existing Content reuse already created components
-> * Create New Content - create a new data source for the component
-> * Search for Content - search for any data source needed for the component
-> * Clone Current Content - create a new data source for the component
++* Select Existing Content reuse already created components
++* Create New Content - create a new data source for the component
++* Search for Content - search for any data source needed for the component
++* Clone Current Content - create a new data source for the component
 ![image](https://github.com/Harazin-ARI/loomis/assets/170932966/4fca0004-314d-456e-a1ae-433826f0c9d6)
 
 * For most components, you can directly insert text in the Experience Editor by typing it into the field labeled “No text in field“.
@@ -35,7 +35,8 @@ To add a component in the Sitecore Experience Editor please follow these steps:
 * CTA button definitions are managed in a separate window. Clicking on a CTA button will display a menu ribbon.
 * By clicking on the first icon, a new window will open where you can select the target item and type the "Link Description" – the text that will be visible on the page. Then, click "OK."
 * To save and view all your changes in Experience Editor, click "Save".
-> ![image](https://github.com/Harazin-ARI/loomis/assets/170932966/e0fc3b24-d7d7-49f7-9995-30402f12b8e0)
+
+![image](https://github.com/Harazin-ARI/loomis/assets/170932966/e0fc3b24-d7d7-49f7-9995-30402f12b8e0)
 
 
 
