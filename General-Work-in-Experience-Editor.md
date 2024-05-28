@@ -35,6 +35,7 @@ To add a component in the Sitecore Experience Editor please follow these steps:
 * CTA button definitions are managed in a separate window. Clicking on a CTA button will display a menu ribbon.
 * By clicking on the first icon, a new window will open where you can select the target item and type the "Link Description" – the text that will be visible on the page. Then, click "OK."
 * To save and view all your changes in Experience Editor, click "Save".
+
 ![image](https://github.com/Harazin-ARI/loomis/assets/170932966/e0fc3b24-d7d7-49f7-9995-30402f12b8e0)
 
 
